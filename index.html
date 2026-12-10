@@ -3,16 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Capampangan Final Project - Sebastian</title>
+<title>Capampangan Final Project - Basher Capampangan</title>
 <script src="https://cdn.tailwindcss.com"></script>
+<style>
+body { background: #0a0a0a; }
+.gold { color: #facc15; }
+.gold-bg { background: #facc15; }
+.card { background: #171717; border: 1px solid #262626; }
+</style>
 </head>
-<body class="bg-white text-black font-sans">
+<body class="text-white font-sans">
 
 <!-- HEADER -->
-<header class="p-5 flex justify-between items-center shadow">
-<h1 class="text-2xl font-bold">Sebastian</h1>
-<nav class="flex gap-4">
-<a href="#home">Home</a>
+<header class="p-5 flex justify-between items-center border-b border-neutral-800 sticky top-0 bg-black/90 z-50">
+<h1 class="text-2xl font-black">BASHER<span class="gold">.</span> CAPAMPANGAN</h1>
+<nav class="flex gap-4 text-sm font-bold">
+<a href="#home" class="gold">Home</a>
 <a href="#about">About</a>
 <a href="#project">Project</a>
 </nav>
@@ -20,32 +26,52 @@
 
 <!-- HOME -->
 <section id="home" class="text-center py-16 px-5">
-<h2 class="text-3xl font-black">Capampangan Final Project</h2>
-<p class="mt-3 text-gray-600">Masanting ya ing Capampangan! Welcome to my portfolio.</p>
-<a href="#project" class="inline-block mt-5 bg-black text-white px-5 py-3 rounded-full font-bold">View My Project</a>
+<h2 class="text-4xl font-black leading-tight">Capampangan<br><span class="gold">Final Project</span></h2>
+<p class="mt-3 text-neutral-400">Welcome to my portfolio.<br>Proud to be Capampangan from Roxas City.</p>
+<a href="#project" class="inline-block mt-5 gold-bg text-black px-6 py-3 rounded-full font-black">View My Project</a>
 </section>
 
 <!-- ABOUT -->
-<section id="about" class="px-5 py-10 bg-gray-100">
-<h2 class="text-2xl font-bold">About Me</h2>
-<p class="mt-3">Hello! I am Sebastian, a student from Pampanga. I am still learning, I work hard and I finish what I start. I made this website with patience to show my love for Capampangan culture.</p>
+<section id="about" class="px-5 py-10">
+<div class="card rounded-2xl p-6">
+<h2 class="text-2xl font-black">About Me</h2>
+<p class="mt-3 text-neutral-300 leading-relaxed">Hello! I am Basher Capampangan, a student from Roxas City. I am still learning, I work hard and I finish what I start. I made this website with patience to show my love for Capampangan culture.</p>
+<div class="grid grid-cols-3 gap-3 mt-5 text-center">
+<div class="bg-black rounded-xl p-3"><p class="text-xl font-black gold">100%</p><p class="text-xs text-neutral-400">Effort</p></div>
+<div class="bg-black rounded-xl p-3"><p class="text-xl font-black gold">Roxas City</p><p class="text-xs text-neutral-400">Home</p></div>
+<div class="bg-black rounded-xl p-3"><p class="text-xl font-black gold">Capampangan</p><p class="text-xs text-neutral-400">Proud</p></div>
+</div>
+</div>
+</section>
+
+<!-- CAPAMPANGAN WORDS -->
+<section class="px-5 py-5">
+<h2 class="text-2xl font-black">Capampangan Words</h2>
+<div class="grid grid-cols-2 gap-3 mt-4">
+<div class="card rounded-xl p-4"><p class="gold font-black">Kaluguran</p><p class="text-sm text-neutral-400">Love</p></div>
+<div class="card rounded-xl p-4"><p class="gold font-black">Mialiwang</p><p class="text-sm text-neutral-400">Different / Unique</p></div>
+<div class="card rounded-xl p-4"><p class="gold font-black">Salamat</p><p class="text-sm text-neutral-400">Thank You</p></div>
+<div class="card rounded-xl p-4"><p class="gold font-black">Malugud</p><p class="text-sm text-neutral-400">Kind / Loving</p></div>
+</div>
 </section>
 
 <!-- PROJECT -->
 <section id="project" class="px-5 py-10">
-<h2 class="text-2xl font-bold">My Project</h2>
-<div class="mt-4 border rounded-xl p-5 shadow">
-<h3 class="text-xl font-bold">This Project</h3>
-<p class="mt-2 text-gray-600">This website is my final project. It shows who I am and where I come from - Capampangan.</p>
-<a href="https://github.com/bash3330" class="inline-block mt-4 bg-black text-white px-4 py-2 rounded-full">My GitHub</a>
+<h2 class="text-2xl font-black">My Project</h2>
+<div class="mt-4 card rounded-2xl p-6">
+<h3 class="text-xl font-black">This Project</h3>
+<p class="mt-2 text-neutral-400">This website is my final project. It shows who I am and where I come from - Basher Capampangan from Roxas City.</p>
+<a href="https://github.com/bash3330" class="inline-block mt-4 gold-bg text-black px-5 py-2 rounded-full font-black text-sm">My GitHub</a>
 </div>
 </section>
 
 <!-- FOOTER -->
-<footer class="text-center p-5 bg-black text-white">
-<p>Thank you for visiting. I am still learning, I work hard and I finish what I start.</p>
-<p class="mt-2 text-sm">Made by Sebastian - Capampangan Final Project</p>
+<footer class="text-center p-5 border-t border-neutral-800">
+<p class="font-black">BASHER<span class="gold">.</span> CAPAMPANGAN</p>
+<p class="mt-2 text-sm text-neutral-500">Thank you for visiting. I am still learning, I work hard and I finish what I start.</p>
+<p class="mt-2 text-sm text-neutral-500">Made by Basher Capampangan - Roxas City - Capampangan Final Project</p>
 </footer>
 
 </body>
 </html>
+
